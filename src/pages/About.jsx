@@ -8,7 +8,7 @@ const education = [
     degree: 'B.Tech in Computer Science & Engineering',
     institution: 'BV Raju Institute of Technology (BVRIT)',
     location: 'Hyderabad, India',
-    period: '2022 – 2026 (Expected)',
+    period: '2022 – 2026',
     highlight: true,
   },
   {
